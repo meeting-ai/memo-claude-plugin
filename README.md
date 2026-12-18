@@ -2,13 +2,24 @@
 
 ![Meeting.ai in a meeting room, with the Meeting.ai notetaker on the table](assets/banner.webp)
 
-Meeting.ai is the AI that works before, during, and after your meeting. It records your calls
-and writes the notes.
+Record, read, and share your meeting notes with Claude.
 
-This plugin brings that into Claude. Once connected, you talk to Claude about your meetings
-the way you would talk to a colleague who sat in every one of them: ask what happened, ask
-what was decided, ask for it written up differently, ask for a picture of it. Decks, research,
-and spreadsheets are made in the Meeting.ai app, not through this plugin.
+With meeting notes as context, Claude can get things done accurately from what was decided
+in your meetings.
+
+Connect Claude with your Meeting.ai account to get access to your meeting summaries,
+transcripts, and visual notes, from in-person meetings and from Zoom, Google Meet, and Teams.
+
+Once connected, ask Claude to...
+
+- Brief me before my 3pm sync, find what we decided about pricing in last week's update
+- Send the Meeting.ai notetaker to my Google Meet and take notes
+- Summarize the decisions and action items from my last meeting
+- Create a slide based on our decision from yesterday's project standup meeting
+- Draft the follow-up email for my last client meeting, with decisions, owners and next steps
+
+Claude can only see the meeting notes that your Meeting.ai account can access. Sending the
+notetaker to an online meeting requires a subscription plan.
 
 ## Install
 
@@ -42,13 +53,11 @@ web app under Settings › MCP & CLI. If you don't have an account yet, create o
 
 ## Try it
 
-Once connected, ask in plain words. Three to start with:
+Ask Claude:
 
-> Join my Google Meet and take notes: https://meet.google.com/abc-defg-hij
+> Summarize the decisions and action items from my last meeting.
 
-> Recap all my Acme meetings from September into one summary: decisions, open questions, and action items with owners.
-
-> What did we decide about pricing in last week's meetings?
+Once Claude retrieves your meeting from Meeting.ai, you're connected.
 
 ## Everything else
 
