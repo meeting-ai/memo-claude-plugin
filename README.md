@@ -19,7 +19,7 @@ Once connected, ask Claude to...
 - Draft the follow-up email for my last client meeting, with decisions, owners and next steps
 
 Claude can only see the meeting notes that your Meeting.ai account can access. Sending the
-notetaker to an online meeting requires a subscription plan.
+notetaker to an online meeting requires a subscription plan, coins, or meeting credits.
 
 ## Install
 
