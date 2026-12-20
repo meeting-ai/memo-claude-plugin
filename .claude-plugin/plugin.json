@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "meeting-ai",
   "displayName": "Meeting.ai",
-  "version": "1.0.6",
-  "description": "Meeting.ai is the AI that works before, during, and after your meeting. Record calls, read transcripts, read and edit notes, combine meetings into recaps, export, and share.",
+  "version": "1.0.7",
+  "description": "Record, read, and share your meeting notes with Claude.",
   "author": {
     "name": "Meeting.ai",
     "url": "https://meeting.ai"

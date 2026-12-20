@@ -10,7 +10,7 @@
     {
       "name": "meeting-ai",
       "source": "./",
-      "description": "Meeting.ai is the AI that works before, during, and after your meeting. Record calls, read transcripts, read and edit notes, combine meetings into recaps, export, and share."
+      "description": "Record, read, and share your meeting notes with Claude."
     }
   ]
 }
